@@ -1,5 +1,3 @@
-Welcome to the statistics book wiki!
+Welcome to the Statistics Book Wiki Page;
 
-Measures of Central Tendency
-
-Measures of Central tendency measures the 
+- Measures of Central Tendency
