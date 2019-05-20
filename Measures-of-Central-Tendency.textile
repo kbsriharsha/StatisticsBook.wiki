@@ -1,0 +1,6 @@
+A summary statistic which is used to represent the whole dataset. 
+
+There are three measures of central tendency
+- Mean 
+- Median and
+- Mode 
