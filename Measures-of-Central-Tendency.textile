@@ -1,6 +1,10 @@
-A summary statistic which is used to represent the whole dataset. 
+The measure of Central Tendency also known as the measure of central location is a summary statistic that aims to describe the whole data by a single value. 
 
-There are three measures of central tendency
+There are three common measures of central tendency
 - Mean 
 - Median and
 - Mode 
+
+Mean is the most commonly used of all the measures, but under certain conditions, one measure is more appropriate than the other. We will discuss these cases in the later sections. 
+
+Mean: 
