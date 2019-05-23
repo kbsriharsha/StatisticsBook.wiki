@@ -1,0 +1,5 @@
+Let's say you visited New York and wanted to see a Broadway show and you came across some survey results shown below. So before believing or accepting those survey results, if you are a good researcher you should be asking four important questions here. 
+- How the survey is conducted?
+- How many people participated in the survey?
+- At what time of the year season the survey was taken? 
+- At which year the survey was taken?
