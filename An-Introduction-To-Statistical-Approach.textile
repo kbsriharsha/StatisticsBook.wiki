@@ -3,3 +3,15 @@ Let's say you visited New York and wanted to see a Broadway show and you came ac
 - How many people participated in the survey?
 - At what time of the year season the survey was taken? 
 - At which year the survey was taken?
+
+
+
+The field of statistics has been diving into two categories. 
+- Descriptive Statistics
+- Inferential Statistics
+
+Descriptive Statistics deals with the statistical methods dealing with the collection, tabulation, and summarization of data to derive meaning insights without forming any inferences. 
+
+Inferential statistics, on the other hand, is a kind of scientific discipline that uses mathematical methods that help a statistician to analyze, interpret and develop forecasting models and draw inferences from it. Both these fields are inter-related, a typical statistician uses descriptive statistics to analyze the data and interferential statistics to claim/forecast any findings. 
+ 
+The thesis of this book is to guide you through these fields through mathematical equations and programming. If you read this book till end, you would be able to understand these principles implement them with hand and programming. 
